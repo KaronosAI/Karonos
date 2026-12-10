@@ -49,7 +49,7 @@ Karonos is independently developed and released completely free for the entire c
 
 *(No rewards, no locked features, no paywalls — every contribution directly funds open code accessible to everyone.)*
 
-- 💖 **Support / Donate:** *Crowdfunding link coming soon*
+- 💖 **Support / Donate:** [Support Karonos on Ko-fi (Pure Donation)](https://ko-fi.com/karonosai)
 
 ---
 
